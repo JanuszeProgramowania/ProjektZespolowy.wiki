@@ -1,3 +1,3 @@
 ### model bazy
 
-![diagram](http://i.imgur.com/w5OU0Ut.png)
+![diagram](http://i.imgur.com/eFqkOih.png)
